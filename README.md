@@ -1,5 +1,7 @@
 # Sqlstate
 
+![Library](https://github.com/gastromatic/repo-badges/raw/main/svg/repo-kind/library.svg)
+
 Python class for convenient database reflections and sql operations,
 based on [sqlalchemy](https://www.sqlalchemy.org/).
 
